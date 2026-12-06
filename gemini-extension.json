@@ -1,6 +1,6 @@
 {
   "name": "seedance-by-ace-data-cloud",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Seedance text-to-video and image or multimodal-reference video generation via Ace Data Cloud, with native Token setup and same-task results. Independent integration, not an official service product.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
