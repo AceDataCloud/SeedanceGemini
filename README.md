@@ -34,9 +34,7 @@ Read the native consent prompt. The extension adds only Seedance MCP tools, the 
 
 4. Review expiration, usage limits and Allowed APIs. This workflow uses `/seedance/videos`, `/seedance/tasks`. Allow only needed routes. Review [current pricing](https://platform.acedata.cloud/models?utm_source=gemini-cli&utm_medium=referral&utm_campaign=evergreen&utm_content=seedancegemini_before_run) before a generation.
 
-![Create an optional dedicated Key](_assets/tutorial/create-api-key-en.png)
-
-These are authentic masked shared Ace screens reused from SunoDify; the pictured `Dify tutorial` name is illustrative—use `Gemini CLI Seedance` here. Retrieved/reviewed 2026-10-18; original capture date unspecified. [Exact sources and limits](_assets/tutorial/sources.json).
+This Ace console screenshot is reused from SunoDify; use `Gemini CLI Seedance` here. Retrieved/reviewed 2026-10-18; original capture date unspecified. [Exact sources and limits](_assets/tutorial/sources.json).
 
 Paste only the raw Token, without `Bearer `, quotes or masked characters. A `platform-...` account-management token is not the service Key. Trial balance and permissions are whatever your account currently displays.
 
