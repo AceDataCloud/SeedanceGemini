@@ -34,9 +34,7 @@ gemini extensions install https://github.com/AceDataCloud/SeedanceGemini --ref v
 
 4. 按需核有效期、用量与 Allowed APIs。本流程涉及 `/seedance/videos`, `/seedance/tasks`；只开所需接口。提交前核对[当前价格](https://platform.acedata.cloud/models?utm_source=gemini-cli&utm_medium=referral&utm_campaign=evergreen&utm_content=seedancegemini_zh_before_run)。
 
-![创建独立密钥](../_assets/tutorial/create-api-key-en.png)
-
-这是复用的真实 Ace 脱敏界面，图中 Dify tutorial 为旧示例名称，本扩展请用 `Gemini CLI Seedance`。2026-10-18 回读目检，原拍摄日期未注明；[来源](../_assets/tutorial/sources.json)。只复制原始 Token，不带 Bearer、引号或脱敏字符；`platform-...` 管理 Token 不能替代服务 Key，试用额度看当前账号。
+这是复用的真实 Ace 脱敏界面，2026-10-18 回读目检，原拍摄日期未注明；[来源](../_assets/tutorial/sources.json)。只复制原始 Token，不带 Bearer、引号或脱敏字符；`platform-...` 管理 Token 不能替代服务 Key，试用额度看当前账号。
 
 ## 3. 粘到原生密码项
 
