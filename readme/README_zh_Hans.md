@@ -1,5 +1,7 @@
 # Gemini CLI 的 Seedance by Ace Data Cloud 扩展
 
+新安装使用 `gemini extensions install https://github.com/AceDataCloud/SeedanceMCP`。已有用户可运行 `gemini extensions update seedance-by-ace-data-cloud`，按提示更新至迁移版，再检查更新以切换来源。保留原有的扩展名称和凭据设置。固定旧标签的安装请改用新仓库 URL。
+
 用 Gemini CLI 独立安装 Seedance 视频工具与专用 Skill，按原任务 ID 取结果。由 **Ace Data Cloud** 独立提供，不是 Seedance 或 Google 官方产品，也不新增主模型服务商选项。
 
 [English](../README.md) · [当前价格](https://platform.acedata.cloud/models?utm_source=gemini-cli&utm_medium=referral&utm_campaign=evergreen&utm_content=seedancegemini_zh_pricing)
